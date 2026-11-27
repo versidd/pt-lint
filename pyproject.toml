@@ -7,7 +7,7 @@ name = "pt-lint"
 dynamic = ["version"]
 description = "Repère les erreurs classiques dans les configurations Cisco (Packet Tracer) : VLAN, trunks, DHCP, ACL, NAT, OSPF, SSH…"
 requires-python = ">=3.9"
-authors = [{ name = "TON_PSEUDO" }]
+authors = [{ name = "versidd" }]
 keywords = ["cisco", "packet-tracer", "linter", "network", "ccna", "ios", "bts-sio"]
 classifiers = [
     "Environment :: Console",
