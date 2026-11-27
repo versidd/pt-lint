@@ -1,0 +1,329 @@
+<svg xml:space="preserve" class="rich-terminal" viewBox="0 0 1238 1684.8" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+    text { white-space: pre; }
+
+    @font-face {
+        font-family: "Fira Code";
+        src: local("FiraCode-Regular"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Regular.woff2") format("woff2"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff/FiraCode-Regular.woff") format("woff");
+        font-style: normal;
+        font-weight: 400;
+    }
+    @font-face {
+        font-family: "Fira Code";
+        src: local("FiraCode-Bold"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Bold.woff2") format("woff2"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff/FiraCode-Bold.woff") format("woff");
+        font-style: bold;
+        font-weight: 700;
+    }
+
+    .terminal-416791810-matrix {
+        font-family: Fira Code, monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .terminal-416791810-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .terminal-416791810-r1 { fill: #c5c8c6;font-weight: bold }
+.terminal-416791810-r2 { fill: #c5c8c6 }
+.terminal-416791810-r3 { fill: #868887 }
+.terminal-416791810-r4 { fill: #cc555a;font-weight: bold }
+.terminal-416791810-r5 { fill: #98a84b }
+.terminal-416791810-r6 { fill: #d0b344;font-weight: bold }
+.terminal-416791810-r7 { fill: #68a0b3 }
+    </style>
+
+    <defs>
+    <clipPath id="terminal-416791810-clip-terminal">
+      <rect x="0" y="0" width="1219.0" height="1633.8" />
+    </clipPath>
+    <clipPath id="terminal-416791810-line-0">
+    <rect x="0" y="1.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-1">
+    <rect x="0" y="25.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-2">
+    <rect x="0" y="50.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-3">
+    <rect x="0" y="74.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-4">
+    <rect x="0" y="99.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-5">
+    <rect x="0" y="123.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-6">
+    <rect x="0" y="147.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-7">
+    <rect x="0" y="172.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-8">
+    <rect x="0" y="196.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-9">
+    <rect x="0" y="221.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-10">
+    <rect x="0" y="245.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-11">
+    <rect x="0" y="269.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-12">
+    <rect x="0" y="294.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-13">
+    <rect x="0" y="318.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-14">
+    <rect x="0" y="343.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-15">
+    <rect x="0" y="367.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-16">
+    <rect x="0" y="391.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-17">
+    <rect x="0" y="416.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-18">
+    <rect x="0" y="440.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-19">
+    <rect x="0" y="465.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-20">
+    <rect x="0" y="489.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-21">
+    <rect x="0" y="513.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-22">
+    <rect x="0" y="538.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-23">
+    <rect x="0" y="562.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-24">
+    <rect x="0" y="587.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-25">
+    <rect x="0" y="611.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-26">
+    <rect x="0" y="635.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-27">
+    <rect x="0" y="660.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-28">
+    <rect x="0" y="684.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-29">
+    <rect x="0" y="709.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-30">
+    <rect x="0" y="733.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-31">
+    <rect x="0" y="757.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-32">
+    <rect x="0" y="782.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-33">
+    <rect x="0" y="806.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-34">
+    <rect x="0" y="831.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-35">
+    <rect x="0" y="855.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-36">
+    <rect x="0" y="879.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-37">
+    <rect x="0" y="904.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-38">
+    <rect x="0" y="928.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-39">
+    <rect x="0" y="953.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-40">
+    <rect x="0" y="977.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-41">
+    <rect x="0" y="1001.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-42">
+    <rect x="0" y="1026.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-43">
+    <rect x="0" y="1050.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-44">
+    <rect x="0" y="1075.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-45">
+    <rect x="0" y="1099.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-46">
+    <rect x="0" y="1123.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-47">
+    <rect x="0" y="1148.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-48">
+    <rect x="0" y="1172.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-49">
+    <rect x="0" y="1197.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-50">
+    <rect x="0" y="1221.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-51">
+    <rect x="0" y="1245.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-52">
+    <rect x="0" y="1270.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-53">
+    <rect x="0" y="1294.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-54">
+    <rect x="0" y="1319.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-55">
+    <rect x="0" y="1343.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-56">
+    <rect x="0" y="1367.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-57">
+    <rect x="0" y="1392.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-58">
+    <rect x="0" y="1416.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-59">
+    <rect x="0" y="1441.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-60">
+    <rect x="0" y="1465.5" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-61">
+    <rect x="0" y="1489.9" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-62">
+    <rect x="0" y="1514.3" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-63">
+    <rect x="0" y="1538.7" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-64">
+    <rect x="0" y="1563.1" width="1220" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-416791810-line-65">
+    <rect x="0" y="1587.5" width="1220" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#292929" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1236" height="1682.8" rx="8"/><text class="terminal-416791810-title" fill="#c5c8c6" text-anchor="middle" x="618" y="27">pt-lint&#160;exemples/lab-erreurs</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#terminal-416791810-clip-terminal)">
+    
+    <g class="terminal-416791810-matrix">
+    <text class="terminal-416791810-r1" x="0" y="20" textLength="158.6" clip-path="url(#terminal-416791810-line-0)">pt-lint 1.0.0</text><text class="terminal-416791810-r2" x="158.6" y="20" textLength="915" clip-path="url(#terminal-416791810-line-0)"> · 4 équipement(s) : R1 (routeur), R2 (routeur), SW1 (switch), SW2 (switch)</text><text class="terminal-416791810-r2" x="1220" y="20" textLength="12.2" clip-path="url(#terminal-416791810-line-0)">
+</text><text class="terminal-416791810-r2" x="1220" y="44.4" textLength="12.2" clip-path="url(#terminal-416791810-line-1)">
+</text><text class="terminal-416791810-r1" x="0" y="68.8" textLength="24.4" clip-path="url(#terminal-416791810-line-2)">R1</text><text class="terminal-416791810-r3" x="24.4" y="68.8" textLength="244" clip-path="url(#terminal-416791810-line-2)">  (routeur · R1.txt)</text><text class="terminal-416791810-r2" x="1220" y="68.8" textLength="12.2" clip-path="url(#terminal-416791810-line-2)">
+</text><text class="terminal-416791810-r2" x="0" y="93.2" textLength="24.4" clip-path="url(#terminal-416791810-line-3)">  </text><text class="terminal-416791810-r4" x="24.4" y="93.2" textLength="134.2" clip-path="url(#terminal-416791810-line-3)">✖ erreur   </text><text class="terminal-416791810-r2" x="158.6" y="93.2" textLength="24.4" clip-path="url(#terminal-416791810-line-3)">  </text><text class="terminal-416791810-r3" x="183" y="93.2" textLength="97.6" clip-path="url(#terminal-416791810-line-3)">ACL002  </text><text class="terminal-416791810-r2" x="280.6" y="93.2" textLength="878.4" clip-path="url(#terminal-416791810-line-3)"> L&#x27;ACL 10 (appliquée sur « line vty 0 4 ») ne contient que des « deny ».</text><text class="terminal-416791810-r2" x="1220" y="93.2" textLength="12.2" clip-path="url(#terminal-416791810-line-3)">
+</text><text class="terminal-416791810-r2" x="0" y="117.6" textLength="1171.2" clip-path="url(#terminal-416791810-line-4)">                        Avec le deny implicite à la fin, elle bloque TOUT. Ajoute un permit à la</text><text class="terminal-416791810-r2" x="1220" y="117.6" textLength="12.2" clip-path="url(#terminal-416791810-line-4)">
+</text><text class="terminal-416791810-r2" x="0" y="142" textLength="768.6" clip-path="url(#terminal-416791810-line-5)">                        fin si tu veux laisser passer le reste.</text><text class="terminal-416791810-r2" x="1220" y="142" textLength="12.2" clip-path="url(#terminal-416791810-line-5)">
+</text><text class="terminal-416791810-r2" x="0" y="166.4" textLength="292.8" clip-path="url(#terminal-416791810-line-6)">                        </text><text class="terminal-416791810-r5" x="292.8" y="166.4" textLength="329.4" clip-path="url(#terminal-416791810-line-6)">→ access-list 10 permit any</text><text class="terminal-416791810-r2" x="1220" y="166.4" textLength="12.2" clip-path="url(#terminal-416791810-line-6)">
+</text><text class="terminal-416791810-r2" x="0" y="190.8" textLength="24.4" clip-path="url(#terminal-416791810-line-7)">  </text><text class="terminal-416791810-r4" x="24.4" y="190.8" textLength="134.2" clip-path="url(#terminal-416791810-line-7)">✖ erreur   </text><text class="terminal-416791810-r2" x="158.6" y="190.8" textLength="24.4" clip-path="url(#terminal-416791810-line-7)">  </text><text class="terminal-416791810-r3" x="183" y="190.8" textLength="97.6" clip-path="url(#terminal-416791810-line-7)">DHCP001 </text><text class="terminal-416791810-r2" x="280.6" y="190.8" textLength="890.6" clip-path="url(#terminal-416791810-line-7)"> Pool VLAN20 : le default-router 192.168.21.1 n&#x27;est pas dans le réseau du</text><text class="terminal-416791810-r2" x="1220" y="190.8" textLength="12.2" clip-path="url(#terminal-416791810-line-7)">
+</text><text class="terminal-416791810-r2" x="0" y="215.2" textLength="1122.4" clip-path="url(#terminal-416791810-line-8)">                        pool (192.168.20.0/24). Les PC recevront une passerelle injoignable.</text><text class="terminal-416791810-r2" x="1220" y="215.2" textLength="12.2" clip-path="url(#terminal-416791810-line-8)">
+</text><text class="terminal-416791810-r2" x="0" y="239.6" textLength="292.8" clip-path="url(#terminal-416791810-line-9)">                        </text><text class="terminal-416791810-r5" x="292.8" y="239.6" textLength="256.2" clip-path="url(#terminal-416791810-line-9)">→ ip dhcp pool VLAN20</text><text class="terminal-416791810-r2" x="1220" y="239.6" textLength="12.2" clip-path="url(#terminal-416791810-line-9)">
+</text><text class="terminal-416791810-r2" x="0" y="264" textLength="292.8" clip-path="url(#terminal-416791810-line-10)">                        </text><text class="terminal-416791810-r5" x="292.8" y="264" textLength="366" clip-path="url(#terminal-416791810-line-10)">   default-router 192.168.20.1</text><text class="terminal-416791810-r2" x="1220" y="264" textLength="12.2" clip-path="url(#terminal-416791810-line-10)">
+</text><text class="terminal-416791810-r3" x="0" y="288.4" textLength="390.4" clip-path="url(#terminal-416791810-line-11)">  … et 7 autres problèmes sur R1</text><text class="terminal-416791810-r2" x="1220" y="288.4" textLength="12.2" clip-path="url(#terminal-416791810-line-11)">
+</text><text class="terminal-416791810-r2" x="1220" y="312.8" textLength="12.2" clip-path="url(#terminal-416791810-line-12)">
+</text><text class="terminal-416791810-r1" x="0" y="337.2" textLength="24.4" clip-path="url(#terminal-416791810-line-13)">R2</text><text class="terminal-416791810-r3" x="24.4" y="337.2" textLength="244" clip-path="url(#terminal-416791810-line-13)">  (routeur · R2.txt)</text><text class="terminal-416791810-r2" x="1220" y="337.2" textLength="12.2" clip-path="url(#terminal-416791810-line-13)">
+</text><text class="terminal-416791810-r2" x="0" y="361.6" textLength="24.4" clip-path="url(#terminal-416791810-line-14)">  </text><text class="terminal-416791810-r4" x="24.4" y="361.6" textLength="134.2" clip-path="url(#terminal-416791810-line-14)">✖ erreur   </text><text class="terminal-416791810-r2" x="158.6" y="361.6" textLength="24.4" clip-path="url(#terminal-416791810-line-14)">  </text><text class="terminal-416791810-r3" x="183" y="361.6" textLength="97.6" clip-path="url(#terminal-416791810-line-14)">DHCP005 </text><text class="terminal-416791810-r2" x="280.6" y="361.6" textLength="878.4" clip-path="url(#terminal-416791810-line-14)"> Gi0/0 (192.168.30.1) est la passerelle de 192.168.30.0/24, dont le pool</text><text class="terminal-416791810-r2" x="1220" y="361.6" textLength="12.2" clip-path="url(#terminal-416791810-line-14)">
+</text><text class="terminal-416791810-r2" x="0" y="386" textLength="1159" clip-path="url(#terminal-416791810-line-15)">                        DHCP « LAN30 » est sur R1, mais elle n&#x27;a pas de « ip helper-address » :</text><text class="terminal-416791810-r2" x="1220" y="386" textLength="12.2" clip-path="url(#terminal-416791810-line-15)">
+</text><text class="terminal-416791810-r2" x="0" y="410.4" textLength="1159" clip-path="url(#terminal-416791810-line-16)">                        les demandes DHCP (broadcast) ne sortent pas du réseau, les PC n&#x27;auront</text><text class="terminal-416791810-r2" x="1220" y="410.4" textLength="12.2" clip-path="url(#terminal-416791810-line-16)">
+</text><text class="terminal-416791810-r2" x="0" y="434.8" textLength="463.6" clip-path="url(#terminal-416791810-line-17)">                        pas d&#x27;adresse.</text><text class="terminal-416791810-r2" x="1220" y="434.8" textLength="12.2" clip-path="url(#terminal-416791810-line-17)">
+</text><text class="terminal-416791810-r2" x="0" y="459.2" textLength="292.8" clip-path="url(#terminal-416791810-line-18)">                        </text><text class="terminal-416791810-r5" x="292.8" y="459.2" textLength="366" clip-path="url(#terminal-416791810-line-18)">→ interface GigabitEthernet0/0</text><text class="terminal-416791810-r2" x="1220" y="459.2" textLength="12.2" clip-path="url(#terminal-416791810-line-18)">
+</text><text class="terminal-416791810-r2" x="0" y="483.6" textLength="292.8" clip-path="url(#terminal-416791810-line-19)">                        </text><text class="terminal-416791810-r5" x="292.8" y="483.6" textLength="353.8" clip-path="url(#terminal-416791810-line-19)">   ip helper-address 10.0.0.1</text><text class="terminal-416791810-r2" x="1220" y="483.6" textLength="12.2" clip-path="url(#terminal-416791810-line-19)">
+</text><text class="terminal-416791810-r2" x="0" y="508" textLength="24.4" clip-path="url(#terminal-416791810-line-20)">  </text><text class="terminal-416791810-r4" x="24.4" y="508" textLength="134.2" clip-path="url(#terminal-416791810-line-20)">✖ erreur   </text><text class="terminal-416791810-r2" x="158.6" y="508" textLength="24.4" clip-path="url(#terminal-416791810-line-20)">  </text><text class="terminal-416791810-r3" x="183" y="508" textLength="97.6" clip-path="url(#terminal-416791810-line-20)">SEC002  </text><text class="terminal-416791810-r2" x="280.6" y="508" textLength="841.8" clip-path="url(#terminal-416791810-line-20)"> « line vty 0 4 » : « login local » mais aucun « username » n&#x27;existe,</text><text class="terminal-416791810-r2" x="1220" y="508" textLength="12.2" clip-path="url(#terminal-416791810-line-20)">
+</text><text class="terminal-416791810-r2" x="0" y="532.4" textLength="683.2" clip-path="url(#terminal-416791810-line-21)">                        personne ne pourra se connecter.</text><text class="terminal-416791810-r2" x="1220" y="532.4" textLength="12.2" clip-path="url(#terminal-416791810-line-21)">
+</text><text class="terminal-416791810-r2" x="0" y="556.8" textLength="292.8" clip-path="url(#terminal-416791810-line-22)">                        </text><text class="terminal-416791810-r5" x="292.8" y="556.8" textLength="463.6" clip-path="url(#terminal-416791810-line-22)">→ username admin secret &lt;mot-de-passe&gt;</text><text class="terminal-416791810-r2" x="1220" y="556.8" textLength="12.2" clip-path="url(#terminal-416791810-line-22)">
+</text><text class="terminal-416791810-r3" x="0" y="581.2" textLength="390.4" clip-path="url(#terminal-416791810-line-23)">  … et 3 autres problèmes sur R2</text><text class="terminal-416791810-r2" x="1220" y="581.2" textLength="12.2" clip-path="url(#terminal-416791810-line-23)">
+</text><text class="terminal-416791810-r2" x="1220" y="605.6" textLength="12.2" clip-path="url(#terminal-416791810-line-24)">
+</text><text class="terminal-416791810-r1" x="0" y="630" textLength="36.6" clip-path="url(#terminal-416791810-line-25)">SW1</text><text class="terminal-416791810-r3" x="36.6" y="630" textLength="244" clip-path="url(#terminal-416791810-line-25)">  (switch · SW1.txt)</text><text class="terminal-416791810-r2" x="280.6" y="630" textLength="24.4" clip-path="url(#terminal-416791810-line-25)">  </text><text class="terminal-416791810-r3" x="305" y="630" textLength="341.6" clip-path="url(#terminal-416791810-line-25)">→ voir « Entre équipements »</text><text class="terminal-416791810-r2" x="1220" y="630" textLength="12.2" clip-path="url(#terminal-416791810-line-25)">
+</text><text class="terminal-416791810-r1" x="0" y="654.4" textLength="36.6" clip-path="url(#terminal-416791810-line-26)">SW2</text><text class="terminal-416791810-r3" x="36.6" y="654.4" textLength="244" clip-path="url(#terminal-416791810-line-26)">  (switch · SW2.txt)</text><text class="terminal-416791810-r2" x="1220" y="654.4" textLength="12.2" clip-path="url(#terminal-416791810-line-26)">
+</text><text class="terminal-416791810-r2" x="0" y="678.8" textLength="24.4" clip-path="url(#terminal-416791810-line-27)">  </text><text class="terminal-416791810-r6" x="24.4" y="678.8" textLength="134.2" clip-path="url(#terminal-416791810-line-27)">▲ attention</text><text class="terminal-416791810-r2" x="158.6" y="678.8" textLength="24.4" clip-path="url(#terminal-416791810-line-27)">  </text><text class="terminal-416791810-r3" x="183" y="678.8" textLength="97.6" clip-path="url(#terminal-416791810-line-27)">GW002   </text><text class="terminal-416791810-r2" x="280.6" y="678.8" textLength="817.4" clip-path="url(#terminal-416791810-line-27)"> ip default-gateway 192.168.99.254 : aucun équipement n&#x27;a l&#x27;adresse</text><text class="terminal-416791810-r2" x="1220" y="678.8" textLength="12.2" clip-path="url(#terminal-416791810-line-27)">
+</text><text class="terminal-416791810-r2" x="0" y="703.2" textLength="1134.6" clip-path="url(#terminal-416791810-line-28)">                        192.168.99.254 sur le réseau 192.168.99.0/24. Le routeur de ce réseau</text><text class="terminal-416791810-r2" x="1220" y="703.2" textLength="12.2" clip-path="url(#terminal-416791810-line-28)">
+</text><text class="terminal-416791810-r2" x="0" y="727.6" textLength="902.8" clip-path="url(#terminal-416791810-line-29)">                        est 192.168.99.1 (R1 Gi0/0.99) : faute de frappe ?</text><text class="terminal-416791810-r2" x="1220" y="727.6" textLength="12.2" clip-path="url(#terminal-416791810-line-29)">
+</text><text class="terminal-416791810-r2" x="0" y="752" textLength="292.8" clip-path="url(#terminal-416791810-line-30)">                        </text><text class="terminal-416791810-r5" x="292.8" y="752" textLength="402.6" clip-path="url(#terminal-416791810-line-30)">→ ip default-gateway 192.168.99.1</text><text class="terminal-416791810-r2" x="1220" y="752" textLength="12.2" clip-path="url(#terminal-416791810-line-30)">
+</text><text class="terminal-416791810-r2" x="0" y="776.4" textLength="24.4" clip-path="url(#terminal-416791810-line-31)">  </text><text class="terminal-416791810-r6" x="24.4" y="776.4" textLength="134.2" clip-path="url(#terminal-416791810-line-31)">▲ attention</text><text class="terminal-416791810-r2" x="158.6" y="776.4" textLength="24.4" clip-path="url(#terminal-416791810-line-31)">  </text><text class="terminal-416791810-r3" x="183" y="776.4" textLength="97.6" clip-path="url(#terminal-416791810-line-31)">SW010   </text><text class="terminal-416791810-r2" x="280.6" y="776.4" textLength="854" clip-path="url(#terminal-416791810-line-31)"> Vlan99 a une IP (192.168.99.2/24) mais le VLAN 99 n&#x27;existe pas sur ce</text><text class="terminal-416791810-r2" x="1220" y="776.4" textLength="12.2" clip-path="url(#terminal-416791810-line-31)">
+</text><text class="terminal-416791810-r2" x="0" y="800.8" textLength="1098" clip-path="url(#terminal-416791810-line-32)">                        switch (absent de « show vlan brief ») : l&#x27;interface restera down.</text><text class="terminal-416791810-r2" x="1220" y="800.8" textLength="12.2" clip-path="url(#terminal-416791810-line-32)">
+</text><text class="terminal-416791810-r2" x="0" y="825.2" textLength="292.8" clip-path="url(#terminal-416791810-line-33)">                        </text><text class="terminal-416791810-r5" x="292.8" y="825.2" textLength="109.8" clip-path="url(#terminal-416791810-line-33)">→ vlan 99</text><text class="terminal-416791810-r2" x="1220" y="825.2" textLength="12.2" clip-path="url(#terminal-416791810-line-33)">
+</text><text class="terminal-416791810-r2" x="0" y="849.6" textLength="292.8" clip-path="url(#terminal-416791810-line-34)">                        </text><text class="terminal-416791810-r5" x="292.8" y="849.6" textLength="158.6" clip-path="url(#terminal-416791810-line-34)">   name &lt;NOM&gt;</text><text class="terminal-416791810-r2" x="1220" y="849.6" textLength="12.2" clip-path="url(#terminal-416791810-line-34)">
+</text><text class="terminal-416791810-r2" x="1220" y="874" textLength="12.2" clip-path="url(#terminal-416791810-line-35)">
+</text><text class="terminal-416791810-r1" x="0" y="898.4" textLength="207.4" clip-path="url(#terminal-416791810-line-36)">Entre équipements</text><text class="terminal-416791810-r2" x="1220" y="898.4" textLength="12.2" clip-path="url(#terminal-416791810-line-36)">
+</text><text class="terminal-416791810-r2" x="0" y="922.8" textLength="24.4" clip-path="url(#terminal-416791810-line-37)">  </text><text class="terminal-416791810-r4" x="24.4" y="922.8" textLength="134.2" clip-path="url(#terminal-416791810-line-37)">✖ erreur   </text><text class="terminal-416791810-r2" x="158.6" y="922.8" textLength="24.4" clip-path="url(#terminal-416791810-line-37)">  </text><text class="terminal-416791810-r3" x="183" y="922.8" textLength="97.6" clip-path="url(#terminal-416791810-line-37)">IP001   </text><text class="terminal-416791810-r2" x="280.6" y="922.8" textLength="854" clip-path="url(#terminal-416791810-line-37)"> L&#x27;adresse 192.168.99.2 est configurée plusieurs fois (SW1 Vlan99, SW2</text><text class="terminal-416791810-r2" x="1220" y="922.8" textLength="12.2" clip-path="url(#terminal-416791810-line-37)">
+</text><text class="terminal-416791810-r2" x="0" y="947.2" textLength="1134.6" clip-path="url(#terminal-416791810-line-38)">                        Vlan99) : deux interfaces ne peuvent pas avoir la même IP, ça crée un</text><text class="terminal-416791810-r2" x="1220" y="947.2" textLength="12.2" clip-path="url(#terminal-416791810-line-38)">
+</text><text class="terminal-416791810-r2" x="0" y="971.6" textLength="390.4" clip-path="url(#terminal-416791810-line-39)">                        conflit.</text><text class="terminal-416791810-r2" x="1220" y="971.6" textLength="12.2" clip-path="url(#terminal-416791810-line-39)">
+</text><text class="terminal-416791810-r2" x="0" y="996" textLength="24.4" clip-path="url(#terminal-416791810-line-40)">  </text><text class="terminal-416791810-r4" x="24.4" y="996" textLength="134.2" clip-path="url(#terminal-416791810-line-40)">✖ erreur   </text><text class="terminal-416791810-r2" x="158.6" y="996" textLength="24.4" clip-path="url(#terminal-416791810-line-40)">  </text><text class="terminal-416791810-r3" x="183" y="996" textLength="97.6" clip-path="url(#terminal-416791810-line-40)">OSPF001 </text><text class="terminal-416791810-r2" x="280.6" y="996" textLength="878.4" clip-path="url(#terminal-416791810-line-40)"> R1 Se0/0/0 ↔ R2 Se0/0/0 (10.0.0.0/30) : R1 met ce lien dans l&#x27;area 0 et</text><text class="terminal-416791810-r2" x="1220" y="996" textLength="12.2" clip-path="url(#terminal-416791810-line-40)">
+</text><text class="terminal-416791810-r2" x="0" y="1020.4" textLength="1122.4" clip-path="url(#terminal-416791810-line-41)">                        R2 dans l&#x27;area 1. Les deux côtés d&#x27;un lien OSPF doivent être dans la</text><text class="terminal-416791810-r2" x="1220" y="1020.4" textLength="12.2" clip-path="url(#terminal-416791810-line-41)">
+</text><text class="terminal-416791810-r2" x="0" y="1044.8" textLength="707.6" clip-path="url(#terminal-416791810-line-42)">                        même area, sinon pas de voisinage.</text><text class="terminal-416791810-r2" x="1220" y="1044.8" textLength="12.2" clip-path="url(#terminal-416791810-line-42)">
+</text><text class="terminal-416791810-r2" x="0" y="1069.2" textLength="292.8" clip-path="url(#terminal-416791810-line-43)">                        </text><text class="terminal-416791810-r5" x="292.8" y="1069.2" textLength="122" clip-path="url(#terminal-416791810-line-43)">→ ! sur R2</text><text class="terminal-416791810-r2" x="1220" y="1069.2" textLength="12.2" clip-path="url(#terminal-416791810-line-43)">
+</text><text class="terminal-416791810-r2" x="0" y="1093.6" textLength="292.8" clip-path="url(#terminal-416791810-line-44)">                        </text><text class="terminal-416791810-r5" x="292.8" y="1093.6" textLength="183" clip-path="url(#terminal-416791810-line-44)">  router ospf 1</text><text class="terminal-416791810-r2" x="1220" y="1093.6" textLength="12.2" clip-path="url(#terminal-416791810-line-44)">
+</text><text class="terminal-416791810-r2" x="0" y="1118" textLength="292.8" clip-path="url(#terminal-416791810-line-45)">                        </text><text class="terminal-416791810-r5" x="292.8" y="1118" textLength="451.4" clip-path="url(#terminal-416791810-line-45)">   no network 10.0.0.0 0.0.0.3 area 1</text><text class="terminal-416791810-r2" x="1220" y="1118" textLength="12.2" clip-path="url(#terminal-416791810-line-45)">
+</text><text class="terminal-416791810-r2" x="0" y="1142.4" textLength="292.8" clip-path="url(#terminal-416791810-line-46)">                        </text><text class="terminal-416791810-r5" x="292.8" y="1142.4" textLength="414.8" clip-path="url(#terminal-416791810-line-46)">   network 10.0.0.0 0.0.0.3 area 0</text><text class="terminal-416791810-r2" x="1220" y="1142.4" textLength="12.2" clip-path="url(#terminal-416791810-line-46)">
+</text><text class="terminal-416791810-r2" x="0" y="1166.8" textLength="24.4" clip-path="url(#terminal-416791810-line-47)">  </text><text class="terminal-416791810-r4" x="24.4" y="1166.8" textLength="134.2" clip-path="url(#terminal-416791810-line-47)">✖ erreur   </text><text class="terminal-416791810-r2" x="158.6" y="1166.8" textLength="24.4" clip-path="url(#terminal-416791810-line-47)">  </text><text class="terminal-416791810-r3" x="183" y="1166.8" textLength="97.6" clip-path="url(#terminal-416791810-line-47)">SW002   </text><text class="terminal-416791810-r2" x="280.6" y="1166.8" textLength="878.4" clip-path="url(#terminal-416791810-line-47)"> SW1 Gi0/1 ↔ SW2 Gi0/1 : VLAN natif 99 côté SW1 et 1 côté SW2. Le trafic</text><text class="terminal-416791810-r2" x="1220" y="1166.8" textLength="12.2" clip-path="url(#terminal-416791810-line-47)">
+</text><text class="terminal-416791810-r2" x="0" y="1191.2" textLength="1085.8" clip-path="url(#terminal-416791810-line-48)">                        non tagué passe d&#x27;un VLAN à l&#x27;autre (et CDP affiche « native VLAN</text><text class="terminal-416791810-r2" x="1220" y="1191.2" textLength="12.2" clip-path="url(#terminal-416791810-line-48)">
+</text><text class="terminal-416791810-r2" x="0" y="1215.6" textLength="439.2" clip-path="url(#terminal-416791810-line-49)">                        mismatch »).</text><text class="terminal-416791810-r2" x="1220" y="1215.6" textLength="12.2" clip-path="url(#terminal-416791810-line-49)">
+</text><text class="terminal-416791810-r2" x="0" y="1240" textLength="292.8" clip-path="url(#terminal-416791810-line-50)">                        </text><text class="terminal-416791810-r5" x="292.8" y="1240" textLength="134.2" clip-path="url(#terminal-416791810-line-50)">→ ! sur SW2</text><text class="terminal-416791810-r2" x="1220" y="1240" textLength="12.2" clip-path="url(#terminal-416791810-line-50)">
+</text><text class="terminal-416791810-r2" x="0" y="1264.4" textLength="292.8" clip-path="url(#terminal-416791810-line-51)">                        </text><text class="terminal-416791810-r5" x="292.8" y="1264.4" textLength="366" clip-path="url(#terminal-416791810-line-51)">  interface GigabitEthernet0/1</text><text class="terminal-416791810-r2" x="1220" y="1264.4" textLength="12.2" clip-path="url(#terminal-416791810-line-51)">
+</text><text class="terminal-416791810-r2" x="0" y="1288.8" textLength="292.8" clip-path="url(#terminal-416791810-line-52)">                        </text><text class="terminal-416791810-r5" x="292.8" y="1288.8" textLength="414.8" clip-path="url(#terminal-416791810-line-52)">   switchport trunk native vlan 99</text><text class="terminal-416791810-r2" x="1220" y="1288.8" textLength="12.2" clip-path="url(#terminal-416791810-line-52)">
+</text><text class="terminal-416791810-r2" x="0" y="1313.2" textLength="24.4" clip-path="url(#terminal-416791810-line-53)">  </text><text class="terminal-416791810-r4" x="24.4" y="1313.2" textLength="134.2" clip-path="url(#terminal-416791810-line-53)">✖ erreur   </text><text class="terminal-416791810-r2" x="158.6" y="1313.2" textLength="24.4" clip-path="url(#terminal-416791810-line-53)">  </text><text class="terminal-416791810-r3" x="183" y="1313.2" textLength="97.6" clip-path="url(#terminal-416791810-line-53)">SW003   </text><text class="terminal-416791810-r2" x="280.6" y="1313.2" textLength="829.6" clip-path="url(#terminal-416791810-line-53)"> R1 Gi0/0 ↔ SW1 Fa0/1 : R1 fait du router-on-a-stick sur Gi0/0 (VLAN</text><text class="terminal-416791810-r2" x="1220" y="1313.2" textLength="12.2" clip-path="url(#terminal-416791810-line-53)">
+</text><text class="terminal-416791810-r2" x="0" y="1337.6" textLength="1122.4" clip-path="url(#terminal-416791810-line-54)">                        10,20,99) mais le port Fa0/1 de SW1 est en dynamic auto (le mode par</text><text class="terminal-416791810-r2" x="1220" y="1337.6" textLength="12.2" clip-path="url(#terminal-416791810-line-54)">
+</text><text class="terminal-416791810-r2" x="0" y="1362" textLength="1134.6" clip-path="url(#terminal-416791810-line-55)">                        défaut). Un routeur ne négocie pas le trunk (DTP) : il faut forcer le</text><text class="terminal-416791810-r2" x="1220" y="1362" textLength="12.2" clip-path="url(#terminal-416791810-line-55)">
+</text><text class="terminal-416791810-r2" x="0" y="1386.4" textLength="512.4" clip-path="url(#terminal-416791810-line-56)">                        trunk côté switch.</text><text class="terminal-416791810-r2" x="1220" y="1386.4" textLength="12.2" clip-path="url(#terminal-416791810-line-56)">
+</text><text class="terminal-416791810-r2" x="0" y="1410.8" textLength="292.8" clip-path="url(#terminal-416791810-line-57)">                        </text><text class="terminal-416791810-r5" x="292.8" y="1410.8" textLength="134.2" clip-path="url(#terminal-416791810-line-57)">→ ! sur SW1</text><text class="terminal-416791810-r2" x="1220" y="1410.8" textLength="12.2" clip-path="url(#terminal-416791810-line-57)">
+</text><text class="terminal-416791810-r2" x="0" y="1435.2" textLength="292.8" clip-path="url(#terminal-416791810-line-58)">                        </text><text class="terminal-416791810-r5" x="292.8" y="1435.2" textLength="329.4" clip-path="url(#terminal-416791810-line-58)">  interface FastEthernet0/1</text><text class="terminal-416791810-r2" x="1220" y="1435.2" textLength="12.2" clip-path="url(#terminal-416791810-line-58)">
+</text><text class="terminal-416791810-r2" x="0" y="1459.6" textLength="292.8" clip-path="url(#terminal-416791810-line-59)">                        </text><text class="terminal-416791810-r5" x="292.8" y="1459.6" textLength="292.8" clip-path="url(#terminal-416791810-line-59)">   switchport mode trunk</text><text class="terminal-416791810-r2" x="1220" y="1459.6" textLength="12.2" clip-path="url(#terminal-416791810-line-59)">
+</text><text class="terminal-416791810-r2" x="0" y="1484" textLength="24.4" clip-path="url(#terminal-416791810-line-60)">  </text><text class="terminal-416791810-r6" x="24.4" y="1484" textLength="134.2" clip-path="url(#terminal-416791810-line-60)">▲ attention</text><text class="terminal-416791810-r2" x="158.6" y="1484" textLength="24.4" clip-path="url(#terminal-416791810-line-60)">  </text><text class="terminal-416791810-r3" x="183" y="1484" textLength="97.6" clip-path="url(#terminal-416791810-line-60)">SW005   </text><text class="terminal-416791810-r2" x="280.6" y="1484" textLength="878.4" clip-path="url(#terminal-416791810-line-60)"> SW1 Gi0/1 ↔ SW2 Gi0/1 : VLAN 20 autorisé côté SW1 mais pas côté SW2. Ce</text><text class="terminal-416791810-r2" x="1220" y="1484" textLength="12.2" clip-path="url(#terminal-416791810-line-60)">
+</text><text class="terminal-416791810-r2" x="0" y="1508.4" textLength="671" clip-path="url(#terminal-416791810-line-61)">                        VLAN ne passe pas par ce trunk.</text><text class="terminal-416791810-r2" x="1220" y="1508.4" textLength="12.2" clip-path="url(#terminal-416791810-line-61)">
+</text><text class="terminal-416791810-r2" x="0" y="1532.8" textLength="292.8" clip-path="url(#terminal-416791810-line-62)">                        </text><text class="terminal-416791810-r5" x="292.8" y="1532.8" textLength="134.2" clip-path="url(#terminal-416791810-line-62)">→ ! sur SW2</text><text class="terminal-416791810-r2" x="1220" y="1532.8" textLength="12.2" clip-path="url(#terminal-416791810-line-62)">
+</text><text class="terminal-416791810-r2" x="0" y="1557.2" textLength="292.8" clip-path="url(#terminal-416791810-line-63)">                        </text><text class="terminal-416791810-r5" x="292.8" y="1557.2" textLength="366" clip-path="url(#terminal-416791810-line-63)">  interface GigabitEthernet0/1</text><text class="terminal-416791810-r2" x="1220" y="1557.2" textLength="12.2" clip-path="url(#terminal-416791810-line-63)">
+</text><text class="terminal-416791810-r2" x="0" y="1581.6" textLength="292.8" clip-path="url(#terminal-416791810-line-64)">                        </text><text class="terminal-416791810-r5" x="292.8" y="1581.6" textLength="475.8" clip-path="url(#terminal-416791810-line-64)">   switchport trunk allowed vlan add 20</text><text class="terminal-416791810-r2" x="1220" y="1581.6" textLength="12.2" clip-path="url(#terminal-416791810-line-64)">
+</text><text class="terminal-416791810-r2" x="1220" y="1606" textLength="12.2" clip-path="url(#terminal-416791810-line-65)">
+</text><text class="terminal-416791810-r2" x="0" y="1630.4" textLength="134.2" clip-path="url(#terminal-416791810-line-66)">Résultat : </text><text class="terminal-416791810-r4" x="134.2" y="1630.4" textLength="109.8" clip-path="url(#terminal-416791810-line-66)">9 erreurs</text><text class="terminal-416791810-r2" x="244" y="1630.4" textLength="36.6" clip-path="url(#terminal-416791810-line-66)"> · </text><text class="terminal-416791810-r6" x="280.6" y="1630.4" textLength="146.4" clip-path="url(#terminal-416791810-line-66)">9 attentions</text><text class="terminal-416791810-r2" x="427" y="1630.4" textLength="36.6" clip-path="url(#terminal-416791810-line-66)"> · </text><text class="terminal-416791810-r7" x="463.6" y="1630.4" textLength="85.4" clip-path="url(#terminal-416791810-line-66)">3 infos</text><text class="terminal-416791810-r2" x="1220" y="1630.4" textLength="12.2" clip-path="url(#terminal-416791810-line-66)">
+</text>
+    </g>
+    </g>
+</svg>

@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pt-lint"
+dynamic = ["version"]
+description = "Repère les erreurs classiques dans les configurations Cisco (Packet Tracer) : VLAN, trunks, DHCP, ACL, NAT, OSPF, SSH…"
+requires-python = ">=3.9"
+authors = [{ name = "TON_PSEUDO" }]
+keywords = ["cisco", "packet-tracer", "linter", "network", "ccna", "ios", "bts-sio"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Education",
+    "Natural Language :: French",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.scripts]
+pt-lint = "ptlint.cli:main"
+
+[project.urls]
+"Code source" = "https://github.com/TON_PSEUDO/pt-lint"
+
+[tool.setuptools]
+packages = ["ptlint", "ptlint.checks"]
+
+[tool.setuptools.dynamic]
+version = { attr = "ptlint.__version__" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
