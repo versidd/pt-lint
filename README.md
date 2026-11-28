@@ -63,9 +63,6 @@ pt-lint R1.txt R2.txt SW1.txt
 
 When everything is fine, you get a short summary:
 
-<img width="1661" height="615" alt="clean-lab" src="https://github.com/user-attachments/assets/c68af6a9-ae3f-43a0-9605-015b5dd83ac2" />
-
-
 ### Markdown report
 
 ```
@@ -74,10 +71,6 @@ pt-lint configs/ -f markdown -o report.md
 
 The Markdown report has a table of all the problems, an addressing table and a topology diagram (Mermaid). GitHub displays the diagram directly when you open the file.
 
-<img width="1764" height="1765" alt="markdown-report" src="https://github.com/user-attachments/assets/90405c4e-8cc7-4eea-9054-0a2284792756" />
-
-
-There is an example in [exemples/rapport-lab-erreurs.md](exemples/rapport-lab-erreurs.md).
 
 ### Other options
 
@@ -109,9 +102,10 @@ pt-lint exemples/lab-corrige
 
 ## Limits
 
-pt-lint only reads text. It doesn't connect to the devices and it doesn't simulate the network, so it can miss problems that only show up at runtime (a cable in the wrong port without CDP output, for example). It is meant to catch the common lab mistakes quickly, not to replace testing.
+pt-lint only reads text. It doesn't connect to the devices and it doesn't simulate the network, so it can miss problems that only show up at runtime (a cable in the wrong port without CDP output, for example). 
+It is meant to catch the common lab mistakes quickly, not to replace testing.
 
-## Run the tests
+## Run tests
 
 ```
 python -m unittest discover -s tests
