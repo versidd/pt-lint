@@ -4,11 +4,6 @@ pt-lint checks Cisco configs from Packet Tracer (or real gear) and tells you wha
 
 You give it the `show running-config` of each device. It reads them all together, figures out how the devices are connected and points out the usual mistakes: a VLAN missing on one side of a trunk, a DHCP pool with the wrong gateway, an ACL line that can never match, an OSPF network in the wrong area, and so on. For each problem it also prints the commands to fix it.
 
-<img width="1864" height="1874" alt="terminal-report" src="https://github.com/user-attachments/assets/4751edf6-e670-4aee-8846-460dc34e18d6" />
-
-
-The reports are written in French.
-
 ## What it checks
 
 There are 59 rules, grouped like this:
@@ -27,13 +22,13 @@ Run `pt-lint --list-rules` to see all of them.
 
 ## Install
 
-You need Python 3.9 or newer. There are no other dependencies.
+Python 3.9 or newer!
 
 ```
 pip install git+https://github.com/versidd/pt-lint
 ```
 
-You can also clone the repo and run it without installing anything:
+Or u can clone the repo and run it without installing anything:
 
 ```
 git clone https://github.com/versidd/pt-lint
