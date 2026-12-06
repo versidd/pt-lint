@@ -22,13 +22,13 @@ Run `pt-lint --list-rules` to see all of them.
 
 ## Install
 
-Python 3.9 or newer!
+Python 3.9 or newer.
 
 ```
 pip install git+https://github.com/versidd/pt-lint
 ```
 
-Or u can clone the repo and run it without installing anything:
+Or you can clone the repo and run it without installing anything:
 
 ```
 git clone https://github.com/versidd/pt-lint
