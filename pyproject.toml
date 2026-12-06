@@ -22,7 +22,7 @@ dependencies = []
 pt-lint = "ptlint.cli:main"
 
 [project.urls]
-"Code source" = "https://github.com/TON_PSEUDO/pt-lint"
+"Code source" = "https://github.com/versidd/pt-lint"
 
 [tool.setuptools]
 packages = ["ptlint", "ptlint.checks"]
